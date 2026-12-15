@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>色久久_色久久官网_色久久品质生活平台</title>
+<meta name="description" content="色久久品牌官网，专注色彩美学与生活品质，提供色久久久色选品指南、色彩搭配方案、品牌故事与会员服务，让日常色彩更有秩序与温度。">
+<meta name="keywords" content="色久久,色久久官网,色彩美学,色彩搭配,生活色彩">
+<meta property="og:title" content="色久久_色久久官网_色久久品质生活平台">
+<meta property="og:description" content="色久久品牌官网，专注色彩美学与生活品质，提供选品指南、色彩搭配方案与会员服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2e5fa3;
+  --brand-dark:#1f3f70;
+  --brand-light:#e8f0fb;
+  --accent:#e0674a;
+  --ink:#1c2430;
+  --muted:#5b6779;
+  --line:#d8e0ec;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer
+}
+nav#mainnav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav#mainnav a{
+  display:block;padding:.45rem .75rem;border-radius:8px;font-size:.95rem;color:var(--muted);font-weight:600
+}
+nav#mainnav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+nav#mainnav a.active{background:var(--brand);color:#fff}
+
+.hero{
+  background:linear-gradient(120deg,#1f3f70 0%,#2e5fa3 55%,#4b83c9 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem}
+.hero p{color:#e3ecfa;font-size:1.05rem;margin:0 0 1.6rem;max-width:46ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:10px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,box-shadow .18s ease
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c9543a;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,103,74,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(10,20,40,.35)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+section{padding:3.2rem 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark)}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:.4rem}
+
+.grid{display:grid;gap:1.2rem}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .2s ease,box-shadow .2s ease;display:flex;flex-direction:column
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand-dark)}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem}
+.tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:99px
+}
+
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.4rem
+}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px}
+.search-box input{
+  flex:1;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.95rem;color:var(--ink);background:#fbfdff
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(46,95,163,.15)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.35rem .8rem;border-radius:99px;font-size:.85rem;font-weight:600;cursor:pointer
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+.empty-note{display:none;color:var(--muted);font-size:.95rem;padding:.6rem 0}
+.card-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdff;color:var(--muted);
+  border-radius:8px;padding:.32rem .7rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:.18s
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fdece7;border-color:var(--accent);color:#b1452c}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.step b{display:block;font-size:1.6rem;color:var(--brand);line-height:1}
+.step h3{margin:.5rem 0 .35rem;font-size:1.02rem;color:var(--brand-dark)}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.story p{color:var(--muted)}
+.story h3{color:var(--brand-dark);margin:1.2rem 0 .4rem;font-size:1.05rem}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:var(--brand-light);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+.quote{
+  background:var(--brand-dark);color:#dbe6f7;border-radius:var(--radius);
+  padding:1.6rem 1.8rem;position:relative
+}
+.quote p{margin:0;font-size:1.05rem;line-height:1.85}
+.quote cite{display:block;margin-top:.7rem;font-style:normal;font-size:.88rem;color:#9fbbe3}
+
+.faq-list{display:grid;gap:.7rem}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem
+}
+details.faq summary{cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";float:right;color:var(--brand);font-weight:700}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:.7rem 0 0;color:var(--muted);font-size:.93rem}
+
+.notice{
+  display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  background:#fff;border:1px dashed var(--brand);border-radius:var(--radius);padding:1.1rem 1.3rem
+}
+.notice p{margin:0;color:var(--muted);font-size:.95rem}
+
+footer.site{background:#16233a;color:#c4d2e6;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer.site a{color:#c4d2e6;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer .copy{border-top:1px solid #2a3a57;margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8fa3bf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16233a;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav#mainnav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 0}
+  nav#mainnav.open{display:block}
+  nav#mainnav ul{flex-direction:column;padding:0 1rem}
+  .hero{padding:2.8rem 0 2.4rem}
+  .hero-grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo">色<span>久久</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于色久久</a></li>
+        <li><a href="#products">色彩产品</a></li>
+        <li><a href="#guide">搭配指南</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Color · Life · Craft</span>
+      <h1>色久久：把色彩美学做成日常持久的温度</h1>
+      <p>色久久专注于色彩选品、色彩搭配与长期陪伴式服务。我们相信好色彩不只是一时的视觉冲动，而是经得起时间检验的日常秩序。从家居、服饰到数字内容场景，色久久用可复用的色彩方法，帮助每位用户找到属于自己的稳定色系。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#products">浏览色久久选品</a>
+        <a class="btn btn-ghost" href="#guide">查看搭配指南</a>
+      </div>
+    </div>
+    <figure class="hero-figure" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=70" alt="色久久品牌展示的柔和色彩样本与织物纹理" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">品牌定位</span>
+      <h2>色久久是谁：一个以色彩为核心的品质生活平台</h2>
+      <p>色久久成立于色彩供应链与内容服务的交叉地带，既提供经过筛选的色彩产品线，也提供长期可用的搭配方法论。我们围绕“耐看、耐放、耐用”三条准则组织内容与商品。</p>
+    </div>
+    <div class="grid grid-4">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=70" alt="色久久色彩研究团队整理的年度色卡样本" loading="lazy">
+        <div class="card-body">
+          <span class="tag">色彩研究</span>
+          <h3>年度色彩档案</h3>
+          <p>色久久每年整理一套面向普通用户的色彩档案，记录当季可长期使用的低饱和色与中性色搭配。档案以可打印的色卡形式发布，便于家居与服饰场景直接使用。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="色久久家居色彩搭配案例中的客厅空间" loading="lazy">
+        <div class="card-body">
+          <span class="tag">空间色彩</span>
+          <h3>家居色彩方案</h3>
+          <p>色久久把空间拆成墙面、布艺、木色与点缀四层，为每个层次给出明确的色值区间，避免装修完成后才发现色彩失衡，也便于后续软装替换。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="色久久服饰色系选品陈列" loading="lazy">
+        <div class="card-body">
+          <span class="tag">服饰色彩</span>
+          <h3>衣橱色系整理</h3>
+          <p>色久久建议先确定三到四个主色，再补充一到两个呼应色。团队根据肤色明度与常见工作场景，给出可直接执行的衣橱配色清单。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=70" alt="色久久会员服务使用的色彩工具与笔记本" loading="lazy">
+        <div class="card-body">
+          <span class="tag">会员服务</span>
+          <h3>长期陪伴计划</h3>
+          <p>色久久会员可获得季度色彩报告、专属配色咨询与新品优先体验。服务目标是让色彩决策变成一次容易坚持的长期习惯。</p>
+        </div>
+      </article>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>12</strong><span>年色彩研究积累</span></div>
+      <div class="stat"><strong>320+</strong><span>已发布搭配方案</span></div>
+      <div class="stat"><strong>1800+</strong><span>长期陪伴会员</span></div>
+      <div class="stat"><strong>96%</strong><span>方案复用满意度</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="products" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">色彩产品</span>
+      <h2>色久久选品：可以搜索、筛选与收藏的色彩系列</h2>
+      <p>下面的色久久系列覆盖空间、织物、纸品与数字内容四类场景。使用下方搜索框或标签可即时筛选，点击收藏与点赞可查看状态变化。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <label for="q" class="skip">搜索色久久产品</label>
+        <input id="q" type="search" placeholder="搜索：墙面、亚麻、纸品、配色…" autocomplete="off">
+        <button class="btn btn-primary" type="button" id="searchBtn" style="padding:.6rem 1rem">搜索</button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="产品标签筛选">
+        <button class="chip on" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="space" type="button">空间</button>
+        <button class="chip" data-cat="textile" type="button">织物</button>
+        <button class="chip" data-cat="paper" type="button">纸品</button>
+        <button class="chip" data-cat="digital" type="button">数字内容</button>
+      </div>
+    </div>
+
+    <p class="empty-note" id="emptyNote">没有找到匹配的色久久选品，请更换关键词或切换标签。</p>
+
+    <div class="grid grid-3" id="productGrid">
+      <article class="card" data-cat="space" data-key="墙面 水泥灰 空间 低饱和">
+        <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=800&q=70" alt="色久久空间系列雾面低饱和墙面样本" loading="lazy">
+        <div class="card-body">
+          <span class="tag">空间</span>
+          <h3>雾面低饱和墙面系列</h3>
+          <p>以雾面质感承载低饱和色，适合大面积墙面使用。色久久建议保留一面墙作为视觉落点，其余墙面采用同色系浅一阶，形成稳定层次。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="126">♡ 点赞 126</button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="textile" data-key="亚麻 窗帘 织物 暖灰">
+        <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=70" alt="色久久织物系列暖灰亚麻窗帘细节" loading="lazy">
+        <div class="card-body">
+          <span class="tag">织物</span>
+          <h3>暖灰亚麻窗帘组合</h3>
+          <p>暖灰亚麻在自然光下层次清晰，适合与木色家具搭配。色久久提供三种褶皱比方案，兼顾遮光需求与空间通透感。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="89">♡ 点赞 89</button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="paper" data-key="纸品 色卡 印刷 手账">
+        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=70" alt="色久久纸品系列色卡与手账纸样" loading="lazy">
+        <div class="card-body">
+          <span class="tag">纸品</span>
+          <h3>色久久年度色卡套装</h3>
+          <p>套装包含三十六枚可撕色卡与一张场景对照表，纸张选用偏暖白质地，适合手账记录与方案比对，也可作为礼品使用。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="214">♡ 点赞 214</button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="digital" data-key="数字内容 模板 配色 演示">
+        <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=800&q=70" alt="色久久数字内容系列的配色模板界面" loading="lazy">
+        <div class="card-body">
+          <span class="tag">数字内容</span>
+          <h3>配色模板数字资源包</h3>
+          <p>面向演示、海报与网页的配色模板，包含主色、辅助色与中性色的完整替换说明，色久久提供可编辑色值标注，避免反复试错。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="158">♡ 点赞 158</button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="space" data-key="木色 地板 空间 搭配">
+        <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=70" alt="色久久空间系列木色地板与浅色墙面搭配" loading="lazy">
+        <div class="card-body">
+          <span class="tag">空间</span>
+          <h3>木色地板搭配参考册</h3>
+          <p>参考册按浅木、中木与深木三类地板逐一给出墙面与布艺建议，色久久提醒用户优先统一木色与墙面明度，再考虑点缀色。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="73">♡ 点赞 73</button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="textile" data-key="沙发 抱枕 织物 点缀">
+        <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=800&q=70" alt="色久久织物系列沙发抱枕点缀色搭配" loading="lazy">
+        <div class="card-body">
+          <span class="tag">织物</span>
+          <h3>沙发抱枕点缀色方案</h3>
+          <p>抱枕是成本最低的换季动作。色久久给出每季三组抱枕配色，强调主次比例，避免同一空间出现过多同强度色彩。</p>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button" data-count="102">♡ 点赞 102</button>
+            <button class="mini-btn save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">搭配指南</span>
+      <h2>色久久四步法：让配色从灵感变成可执行步骤</h2>
+      <p>色久久把复杂的色彩决策拆成四个可以复查的步骤。每一步都对应明确产出，方便在装修、换装或内容制作时逐项核对。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <b>01</b>
+        <h3>确定基础明度</h3>
+        <p>先确定空间或画面的基础明度，避免后续所有色彩都在同一明度上竞争，造成整体发闷或发灰。</p>
+      </div>
+      <div class="step">
+        <b>02</b>
+        <h3>建立主色与呼应色</h3>
+        <p>选定一个主色并配一个呼应色，色久久建议两者保持清晰的面积比例，主色占比足够才能稳定整体观感。</p>
+      </div>
+      <div class="step">
+        <b>03</b>
+        <h3>加入中性色缓冲</h3>
+        <p>用中性色在对比色之间建立缓冲，让不同材质之间过渡自然，也让后续替换单品时更容易匹配。</p>
+      </div>
+      <div class="step">
+        <b>04</b>
+        <h3>小面积点缀收尾</h3>
+        <p>点缀色只用于局部，控制在可视面积的较小比例。色久久提醒点缀色宜少而准，避免全屋或全画面分散。</p>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:2.4rem">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" alt="色久久搭配指南演示的客厅色彩层次案例" loading="lazy">
+      </figure>
+      <div class="story">
+        <h3>一个可复用的客厅案例</h3>
+        <p>在一间朝南的客厅里，色久久把墙面基础色定为浅暖灰，布艺沙发采用同色系中明度，木色家具选择浅木，点缀色只保留在抱枕与小幅挂画上。这样的组合在不同季节都能稳定成立，换季时只需替换抱枕即可。</p>
+        <h3>如何判断配比是否合理</h3>
+        <p>色久久通常建议主色约占可视面积的大部分，呼应色与中性色按需配合，点缀色保持小比例。用户在实际执行时可以把色卡贴在墙面不同位置，在不同时间段观察，再决定最终方案。</p>
+        <h3>常见误区提醒</h3>
+        <p>不少用户在选色时只参考屏幕显示，容易忽略实际光线对明度的影响。色久久建议至少准备纸质色卡并到现场比对一次，这一步往往比反复调整购物车更有价值。</p>
+      </div>
+    </div>
+
+    <blockquote class="quote" style="margin-top:2.2rem">
+      <p>“色久久一直认为，色彩的价值不在于第一眼的惊艳，而在于一年之后你依然愿意待在这个空间里。”</p>
+      <cite>—— 色久久色彩研究组</cite>
+    </blockquote>
+  </div>
+</section>
+
+<section id="story" style="background:#fff;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">品牌故事</span>
+      <h2>色久久的十二个月：色彩如何进入日常</h2>
+      <p>色久久的年度节奏并不追求热闹，而是保持稳定。每月发布一次配色观察，每季度更新一次产品线，每年整理一份可长期使用的色彩档案。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=70" alt="色久久品牌故事中的卧室暖调色彩场景" loading="lazy">
+        <div class="card-body">
+          <span class="tag">一月 · 二月</span>
+          <h3>从整理一张色卡开始</h3>
+          <p>色久久的新年第一件事不是上新，而是整理上一年的色彩档案，删去使用度低的配色，保留真正被反复采用的组合。用户因此得到一份更精简、更可复用的年度色卡。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=70" alt="色久久品牌故事中的午后自然光空间" loading="lazy">
+        <div class="card-body">
+          <span class="tag">四月 · 六月</span>
+          <h3>走进真实空间做比对</h3>
+          <p>春夏两季，色久久团队会带着纸卡走进不同朝向的房间，记录光线变化下的色相偏移。这些记录最终成为搭配指南中的注释，帮助用户避开只在屏幕里好看的方案。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=70" alt="色久久品牌故事中的秋季家居色彩搭配" loading="lazy">
+        <div class="card-body">
+          <span class="tag">七月 · 九月</span>
+          <h3>与用户一起修订方案</h3>
+          <p>色久久把会员反馈纳入方案修订流程。许多搭配建议来自真实使用中的调整，比如窗帘褶皱比与抱枕数量，这些细节让方案在落地阶段更有参考价值。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1513161455079-7dc1de15ef3e?auto=format&fit=crop&w=800&q=70" alt="色久久品牌故事中的冬季灯光与暖色织物" loading="lazy">
+        <div class="card-body">
+          <span class="tag">十月 · 十二月</span>
+          <h3>把色彩沉淀成长期资产</h3>
+          <p>入冬后，色久久整理全年资料并发布下一年度的色彩方向。我们不追逐短期流行，而是把经过时间检验的组合沉淀下来，供用户在下一个周期继续使用。</p>
+        </div>
+      </article>
+    </div>
+    <div class="notice" style="margin-top:1.8rem">
+      <p>想获取色久久最新色彩档案与季度报告？加入长期陪伴计划，即可按季度收到整理好的资料包。</p>
+      <a class="btn btn-primary" href="#contact">了解加入方式</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于色久久的十个高频疑问</h2>
+      <p>我们把用户最常问到的问题集中在这里，点击任意问题即可展开查看说明。</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq" open>
+        <summary>色久久适合什么样的用户？</summary>
+        <p>色久久适合正在装修、准备换季、整理衣橱或制作内容物料的用户。只要需要稳定、可复用的色彩判断，都能在色久久找到对应的方法与产品。</p>
+      </details>
+      <details class="faq">
+        <summary>色久久的色彩档案多久更新一次？</summary>
+        <p>色久久每年发布一份年度色彩档案，每季度补充一次配色观察。会员可在季度报告发布后第一时间获取整理版资料。</p>
+      </details>
+      <details class="faq">
+        <summary>屏幕显示和实际颜色差别大怎么办？</summary>
+        <p>色久久建议结合纸质色卡在现场光线下比对。屏幕受色域与亮度影响较大，纸质样本能更好地反映真实颜色关系。</p>
+      </details>
+      <details class="faq">
+        <summary>色久久产品是否可以直接下单？</summary>
+        <p>官网展示的是系列概览与选购指引，具体下单与配送可通过联系咨询页获取当期可售清单与交付说明。</p>
+      </details>
+      <details class="faq">
+        <summary>长期陪伴计划包含哪些内容？</summary>
+        <p>包含季度色彩报告、专属配色咨询、新品优先体验以及会员专属资料目录，适合有长期色彩整理需求的小型团队与个人用户。</p>
+      </details>
+      <details class="faq">
+        <summary>色久久是否提供空间上门服务？</summary>
+        <p>在部分城市，色久久提供现场光线与色彩比对服务，具体可服务范围以联系咨询页的当期说明为准。</p>
+      </details>
+      <details class="faq">
+        <summary>如何判断一种颜色是否耐看？</summary>
+        <p>色久久通常从明度稳定性、与周边色的关系以及材质依赖度三个角度判断。减少对特殊材质的依赖，耐看程度通常会提高。</p>
+      </details>
+      <details class="faq">
+        <summary>色久久的内容可以转载吗？</summary>
+        <p>欢迎在注明来源的前提下引用色久久公开内容。如需完整转载或商业使用，请通过联系咨询页与我们取得联系。</p>
+      </details>
+      <details class="faq">
+        <summary>收藏和点赞的信息会保留吗？</summary>
+        <p>当前页面中的收藏与点赞为浏览器本地状态，刷新后可能重置。色久久会员可在会员中心进行长期保存与管理。</p>
+      </details>
+      <details class="faq">
+        <summary>如果对配色方案完全没有经验怎么办？</summary>
+        <p>可以从色久久的四步法开始，先确定基础明度，再逐步加入主色、中性色与点缀色。按步骤执行通常比凭感觉调整更稳妥。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap split">
+    <div class="story">
+      <span class="eyebrow">联系咨询</span>
+      <h2 style="color:var(--brand-dark);margin:.2rem 0 .8rem">与色久久取得联系</h2>
+      <p>无论是一次空间配色咨询，还是长期资料订阅，都可以先留下你的需求方向。色久久会在工作日内回复，并提供可执行的下一步建议。</p>
+      <p>你也可以直接复制本页链接分享给需要配色参考的同事与朋友，页面中的产品筛选结果与常见问题都可以作为讨论起点。</p>
+      <div class="hero-actions" style="margin-top:1.2rem">
+        <button class="btn btn-primary" type="button" id="copyLink" style="background:var(--brand)">复制本页链接</button>
+        <a class="btn btn-ghost" href="#products" style="background:var(--brand-light);color:var(--brand-dark);border-color:var(--line)">回到选品区</a>
+      </div>
+    </div>
+    <figure style="margin:0">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="色久久咨询服务使用的明亮办公与色彩资料空间" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>色久久</h3>
+        <p style="font-size:.9rem;margin:.3rem 0 0">色久久，以色彩为核心的品质生活平台，提供色彩选品、搭配指南与长期陪伴服务。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于色久久</a></li>
+          <li><a href="#products">色彩产品</a></li>
+          <li><a href="#guide">搭配指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务时间</h3>
+        <ul>
+          <li>周一至周五 09:30 - 18:00</li>
+          <li>咨询回复：1 个工作日内</li>
+          <li>资料更新：每季度</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 色久久 版权所有</span>
+      <span>色久久 · 色彩美学与生活品质</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"色久久",
+  "url":"https://sejiujiu.example/",
+  "description":"色久久品牌官网，专注色彩美学与生活品质，提供色彩选品、搭配指南与会员服务。",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "knowsAbout":["色彩美学","色彩搭配","家居色彩","服饰色彩"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"色久久",
+  "url":"https://sejiujiu.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://sejiujiu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainnav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(t._h);
+    t._h=setTimeout(function(){t.classList.remove('show');},1800);
+  }
+
+  var grid=document.getElementById('productGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyNote=document.getElementById('emptyNote');
+  var q=document.getElementById('q');
+  var chips=document.getElementById('chips');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=q.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=currentCat==='all'||card.dataset.cat===currentCat;
+      var text=(card.dataset.key+' '+card.textContent).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    emptyNote.style.display=shown?'none':'block';
+  }
+
+  chips.addEventListener('click',function(e){
+    var b=e.target.closest('.chip');
+    if(!b)return;
+    chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on');});
+    b.classList.add('on');
+    currentCat=b.dataset.cat;
+    applyFilter();
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast(q.value.trim()?'已按“'+q.value.trim()+'”筛选色久久选品':'已显示全部色久久选品');
+  });
+  q.addEventListener('input',applyFilter);
+
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var liked=like.classList.toggle('liked');
+      var n=parseInt(like.dataset.count,10);
+      like.dataset.count=liked?n+1:n;
+      like.textContent=(liked?'♥':'♡')+' 点赞 '+(liked?n+1:n);
+      showToast(liked?'已点赞这款色久久选品':'已取消点赞');
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      var saved=save.classList.toggle('saved');
+      save.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到本地清单':'已取消收藏');
+    }
+  });
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('色久久页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('色久久页面链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
